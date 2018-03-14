@@ -45,15 +45,19 @@
 
 - harvest remaining biomass at 6 months
    - pull plants from ground
-   - separate leaves, stem, root
-   - separate a subset of 10 roots for each species
-      - total root length
+   - separate cover crop from weeds
+      - identify and separate species 
+      - dry (48 hrs, 60C), and weight
+   - separate leaves, stem, root for each cover crop species
+   - separate a subset of 10 roots for each cover crop species
+      - measure total root length
       - scan root
-   - dry for 48 hours at 60C and weigh
+   - dry cover crop biomass for 48 hours at 60C and weigh
 
 #### Soil Sampling
 
-- C, N, P, K, Ca, Cu, Fe (?)
-- pH
-- bulk density
-- organic matter
+- take sample at # points from prepared soil every 6 months
+   - C, N, P, K, Ca, Cu, Fe (?)
+   - pH
+   - bulk density
+   - organic matter
