@@ -13,6 +13,7 @@
 - Wind / Wind direction
 - Rain
 - Light
+- The single weather station at ECHO will be sufficient
 
 #### Soil moisture
 
