@@ -5,19 +5,20 @@
 - NEON Plant Sampling
    - 20 x 20 m block immediately N and S of the cover crop trial
    - 1 time per year, goal for completion in dry season
+   - point 31 is southwest corner
 
 #### Micro-climate
 
-- Temperature
-- Relative Humidity
-- Wind / Wind direction
-- Rain
-- Light
-- The single weather station at ECHO will be sufficient
-
-#### Soil moisture
-
-- Soil moisture probe in 'sleeve' 
+- Continuous measurement at TREC with Onset HOBO weather station on 2m tripod
+   - 1 weather station per plot
+   - measurements:
+      - Temperature / Relative Humidity
+      - Wind / Wind direction
+      - Rain
+      - Light (PAR)
+      - soil moisture (probe installed in sand-filled sleeve)
+- Continuous measurement at ECHO with Rainwise weather station on 3m mast
+   - 1 weather station at the site
 
 ### Cover Crop
 
