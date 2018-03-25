@@ -35,16 +35,19 @@
 
 #### Plant sampling
 
+- count total number of plants in each phenological phase per week
+   - emergence
+   - leaf out (first full set of leaves)
+   - first flower / full bloom
+   - seed set
 - choose 10 plants per each species in each block for sampling each week
    - stem diameter at ground level 
    - stem height
    - chlorophyll inflorescence of mast basal fully grown leaf
-
 - choose 1 m^2 of each plot at 3 months
    - pull plants from ground
    - separate leaves, stem, root
    - dry for 48 hours at 60C and weigh
-
 - harvest remaining biomass at 6 months
    - pull plants from ground
    - separate cover crop from weeds
