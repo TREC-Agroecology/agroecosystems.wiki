@@ -36,7 +36,7 @@
 #### Plant sampling
 
 - count total number of plants in each phenological phase per week
->How would we recognize the plants we already count? What if we just measure the date of 50% emergence, 50% Leaf out, and so on?
+>How would we recognize the plants we already count? What if we just record the date of 50% emergence, 50% Leaf out, and so on?
    - emergence
    - leaf out (first full set of leaves)
    - first flower / full bloom
