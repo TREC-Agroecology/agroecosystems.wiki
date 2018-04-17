@@ -14,4 +14,7 @@ Cliff and I have finished the plant diversity survey (PDS) in TREC last Friday. 
 
 **To all the team:** Please add your suggestions to make this plan more efficient.
 
+**Lodging:** Can ECHO provide lodging during our stay?
+
+
 Thank you
