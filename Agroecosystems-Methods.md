@@ -63,14 +63,12 @@
 <li> Use hedge trimmer to cut and the remaining biomass in the subplot</li>
 <li> dry subsample biomass measurements for 48 hours at 60C and weigh dry biomass</li></ol>
 
-#### Soil Sampling
+#### Soil Sampling (discussed in [#16](https://github.com/TREC-Agroecology/agroecosystems/issues/16))
 
-- Bulk Density take two times
+- Bulk Density of subplots takeen once per cropping cycle
    - after tillage, but before sowing
-   - after harvest, as soon as possible
 - Organic matter content (%)
-   - 2 hand-trowels of soil per subplot before sowing and after harvest
-   - perhaps only take once a season? 
+   - composite sample including 2, randomly sampled hand-trowels full of soil per subplot before tilling (which mixes the prior biomass applied to subplot.
 
 #### Drone Photos (ECHO only)
 - When able after 4 weeks, potentially twice
