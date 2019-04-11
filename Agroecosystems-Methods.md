@@ -98,8 +98,8 @@
 
 #### Soil Sampling (discussed in [#16](https://github.com/TREC-Agroecology/agroecosystems/issues/16))
 
-- Bulk Density of subplots takeen once per cropping cycle
-   - after tillage, but before sowing
+- Bulk Density of subplots taken once per cropping cycle
+   - after tillage, but before sowing or before mowing for site prep. 
 - Organic matter content (%)
    - composite sample including 2, randomly sampled hand-trowels full of soil per subplot before tilling (which mixes the prior biomass applied to subplot.
 
