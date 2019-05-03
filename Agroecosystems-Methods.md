@@ -45,11 +45,10 @@
 
 ### Cover Crop
 
-#### Cover crops
-
-- sorghum-sudangrass [90 Day 'Sweet N Sterile'] (_Sorghum bicolor x S. bicolor var. sudanese_)
-- sunn-hemp (_crotalaria juncea_)
-- velvet bean (_Mucuna deeringiana_)
+- Cover crops
+  - sorghum-sudangrass [90 Day 'Sweet N Sterile'] (_Sorghum bicolor x S. bicolor var. sudanese_)
+  - sunn-hemp (_crotalaria juncea_)
+  - velvet bean (_Mucuna deeringiana_)
 
 #### Planting
 
@@ -75,14 +74,26 @@
 
 #### Plant sampling
 
-- emergence
-   - record at 50% per species per plot (more anecdotal, not taken per unit basis)
-   - recorded once
-- chlorophyll 5 random samples taken on mast basal fully grown leaf of separate individuals for each species per unit
-   - biweekly starting at week 4
-- height of population 
-   - small canopy, tall canopy, and average canopy for each species per unit
-   - biweekly starting at week 4 (weeks 4, 6, and 8)
+- Emergence
+  - record at 50% per species per subplot rather than entire plot
+  - recorded once
+
+- Chlorophyll
+ - use SPAD meter, 03 random samples taken on most basal fully grown leaf of separate individuals for each species per 
+    subplot.
+ - record average of 03 measurements
+ - biweekly, starting at week 4 (weeks 4, 6, and 8)
+
+- Height of population
+  - small canopy, tall canopy, and average canopy for each species per subplot unit
+  - biweekly, starting at week 4 (weeks 4, 6, and 8)
+  - use meter stick, from ground level
+
+- Stand count
+  - Taken at the time of harvest
+  - count number of plant for each species in the 1 m quadrants.
+  - use click counter (best) or by hand
+
 - biomass harvest and plant count
 <ol><li> Place 1-meter quadrat in the unit</li>
 <li> Pull out plants and weeds by hand</li>
