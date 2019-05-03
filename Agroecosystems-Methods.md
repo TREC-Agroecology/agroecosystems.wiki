@@ -100,8 +100,12 @@
 
 - Bulk Density of subplots taken once per cropping cycle
    - after tillage, but before sowing or before mowing for site prep. 
-- Organic matter content (%)
-   - composite sample including 2, randomly sampled hand-trowels full of soil per subplot before tilling (which mixes the prior biomass applied to subplot.
+- Organic matter content (SOM%)
+   - Taken before planting, 2-3 weeks after plowing and disking.
+   - Ensure ziplock bags are labeled accordingly.
+   - Set up the sampling area, marked out for each sub-plot.
+   - Take composite samples, randomly sampled 03 hand-trowels (depth of 10 cm) full of soil per subplot.
+   - Sieve samples at 2mm in the field, discard gravel.
 
 #### Drone Photos (ECHO only)
 - When able after 4 weeks, potentially twice
