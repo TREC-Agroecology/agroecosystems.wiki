@@ -108,8 +108,27 @@
 
 #### Soil Sampling (discussed in [#16](https://github.com/TREC-Agroecology/agroecosystems/issues/16))
 
-- Bulk Density of subplots taken once per cropping cycle
-   - after tillage, but before sowing or before mowing for site prep. 
+- Bulk Density
+    - Samples taken once per cropping cycle after mowing
+    - Set up the sampling area, marked out for each sub-plot.
+    - Steel ring  2-3"x2-3" placed on soil 
+    - Wood board placed on top of ring
+    - Rubber hammer used to tap ring flush into ground
+    - cover ring with a cap (to prevent soil from accidentally getting in) 
+    - use hand trowel used to get under steel ring and remove sample 
+    - place soil sample into metal 236.6ml (8oz) canister. 
+    - Samples weighed and recorded without lid, canister teared 
+    - Samples placed in drying oven for 48-96hrs. at 105 C. 
+    - Samples weighed and recorded without lid after drying, canister teared  
+    - All samples sieved at 2 mm
+    - Small aggregates and gravels ground with pestle and mortar 
+    - Samples sieved again
+    - Separate soil from gravel, weigh and record each 
+    - Discard soil, keep gravel 
+    - Measure 200ml of DI water
+    - Add dried gravel
+    - Record water displacement
+
 - Organic matter content (SOM%)
    - Taken before planting, 2-3 weeks after plowing and disking.
    - Ensure ziplock bags are labeled accordingly.
