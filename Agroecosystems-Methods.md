@@ -135,6 +135,7 @@
    - Set up the sampling area, marked out for each sub-plot.
    - Take composite samples, randomly sampled 03 hand-trowels (depth of 10 cm) full of soil per subplot.
    - Sieve samples at 2mm in the field, discard gravel.
+   - Open bags, air dry soil for 2-4 weeks. 
 
 #### Drone Photos (ECHO only)
 - When able after 4 weeks, potentially twice
