@@ -75,7 +75,7 @@
 #### Plant sampling
 
 - Emergence
-  - record at 50% per species per subplot rather than entire plot
+  - record at 50% (anecdotal) per species per subplot rather than entire plot
   - recorded once
 
 - Chlorophyll
