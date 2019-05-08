@@ -94,19 +94,22 @@
   - use click counter (best) or by hand
 
 - Biomass harvest and plant count
-<ol><li> Place 1-meter quadrat in the unit</li>
-<li> Pull out plants and weeds by hand</li>
-<li> Separate cover crop species and weeds (not by species)</li>
+<ol><li>Label twentyfour (24) brown paper sample bags accordinly</li>
+<li> Place 1-meter quadrat in a subplot (9 m2 unit)</li>
+<li> Pull out cover crops and weeds by hand</li>
+<li> Separate cover crops by species and weeds (not by species)</li>
+<li> Count the number of cover crop plants only, for each species </li>
 <li> Separate roots from leaves+stems for each cover crop species</li>
-<li> Weight root, leaves+stems for each species. Weight weed fresh biomass</li>
-<li> Count the number of plants for each species</li>
-<li> Take a subsample of 200 to 500 g of root and leave+stem biomass for each cover crop species until a total of 3 samples per species plant part is obtained per plot (e.g. AG or SP plot)</li>
-<li> Spread biomass evenly over sampled area</li>
-<li> Repeat steps 1-6 for a total of three samples in each subplot</li>
-<li> Use hedge trimmer to cut and the remaining biomass in the subplot</li>
-<li> dry subsample biomass measurements for 48 hours at 60C and weigh dry biomass</li></ol>
+<li> Weight roots, leaves+stems for each species. Weigh weeds fresh biomass</li>
+<li> Take samples of 200 to 500 g of root and leave+stem biomass for each cover crop species until a total of three (03) samples per species plant part is obtained per two rows (combine rows 1 &2, 3&4, 5&6 as needed)</li>
+<li> Take one (01) sample of 200 to 500 g of weeds biomass per row, for total of six (06) for entire plot. 
+<li> Place cover crop and weed biomass samples into brown paper bags, keeping stem+leaves seperate from roots and weeds.</li>
+<li> Spread remaining biomass evenly over sampled area</li>
+<li> Repeat steps 1-11 for each row, for a total of twentyfour (24) samples for the enite plot</li>
+<li> Use hedge trimmer to cut and the remaining biomass in the plot</li>
+<li> Dry down biomass measurements for 48 hours at 60C and weigh dry biomass</li></ol>
 
-#### Soil Sampling (discussed in [#16](https://github.com/TREC-Agroecology/agroecosystems/issues/16))
+#### Soil Sampling 
 
 - Bulk Density
     - Samples taken once per cropping cycle after mowing
