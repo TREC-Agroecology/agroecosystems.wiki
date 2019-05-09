@@ -95,6 +95,8 @@
 
 - Biomass harvest and plant count
 <ol><li>Label twentyfour (24) brown paper sample bags accordinly</li>
+      - (18) bags for cover crop biomass
+      - (06) bags for weed biomass
 <li> Place 1-meter quadrat in a subplot (9 m2 unit)</li>
 <li> Pull out cover crops and weeds by hand</li>
 <li> Separate cover crops by species and weeds (not by species)</li>
