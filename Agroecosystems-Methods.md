@@ -4,7 +4,7 @@
 
 - NEON Plant Sampling
    - 20 x 20 m block immediately N and S of the cover crop trial
-   - 1 time per year, goal for completion in dry season
+   - 01 time per year, goal for completion in dry season
    - point 31 is southwest corner
 
 #### Plot and subplot dimensions
@@ -29,7 +29,7 @@
 #### Micro-climate
 
 - Continuous measurement at TREC with Onset HOBO weather station on 2m tripod
-   - 1 weather station per plot
+   - 01 weather station per plot
    - measurements:
       - Temperature / Relative Humidity
       - Wind / Wind direction
@@ -37,7 +37,7 @@
       - Light (PAR)
       - soil moisture (probe installed in sand-filled sleeve)
 - Continuous measurement at ECHO with Rainwise weather station on 3m mast
-   - 1 weather station at the site
+   - 01 weather station at the site
    - measurements:
       - Temperature / Relative Humidity
       - Wind / Wind direction
@@ -68,15 +68,15 @@
    - 36 envelops of 15.15 g of SH + 25 seeds of VB
    - 36 envelops of 15.15 g of SS + 25 seeds of VB
 
-- one season sown late April/early May
-- second season sown early-mid November
+- First season sown late April/early May
+- Second season sown early-mid November
 - between plantings keep mowed (biweekly at ECHO)
 
 #### Plant sampling
 
 - Emergence
   - record at 50% (anecdotal) per species per subplot rather than entire plot
-  - recorded once
+  - recorded once (01)
 
 - Chlorophyll
    - use SPAD meter, 03 random samples taken on most basal fully grown leaf of separate individuals (small canopy, tall canopy, and average canopy) for each species per subplot.
@@ -94,9 +94,9 @@
   - use click counter (best) or by hand
 
 - Biomass harvest and plant count
-<ol><li>Label twentyfour (24) brown paper sample bags accordinly, per plot. (96) total for TREC.</li>
-      - (18) bags for cover crop biomass
-      - (06) bags for weed biomass
+<ol><li>Label twentyfour (24) brown paper sample bags accordinly, per plot. Nintysix (96) total for TREC.</li>
+      - eighteen (18) bags for cover crop biomass
+      - six (06) bags for weed biomass
 <li> Place 1-meter quadrat in a subplot (9 m2 unit)</li>
 <li> Pull out cover crops and weeds by hand</li>
 <li> Separate cover crops by species and weeds (not by species)</li>
@@ -107,14 +107,14 @@
 <li> Take one (01) sample of 200 to 500 g of weeds biomass per row, for total of six (06) for entire plot. 
 <li> Place cover crop and weed biomass samples into brown paper bags, keeping stem+leaves seperate from roots and weeds.</li>
 <li> Spread remaining biomass evenly over sampled area</li>
-<li> Repeat steps 1-11 for each row, for a total of twentyfour (24) samples for the enite plot</li>
+<li> Repeat steps 1-11 for each row, for a total of twentyfour (24) biomass samples for the enite plot</li>
 <li> Use hedge trimmer to cut and the remaining biomass in the plot</li>
-<li> Dry down biomass measurements for 48 hours at 60C and weigh dry biomass</li></ol>
+<li> Dry down biomass measurements for 48 hours at 60C and weigh dry biomass after</li></ol>
 
 #### Soil Sampling 
 
 - Bulk Density
-    - Samples taken once per cropping cycle after mowing
+    - Samples taken once (01) per cropping cycle after mowing
     - Set up the sampling area, marked out for each sub-plot.
     - Steel ring  2-3"x2-3" placed on soil 
     - Wood board placed on top of ring
