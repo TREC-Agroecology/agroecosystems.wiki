@@ -1,4 +1,5 @@
-Each weather station needs to be visited approximately every 30 days to download the data and relaunch the sensors. Follow these steps.
+Each weather station needs to be visited approximately every 30 days to download the data and relaunch the sensors. Follow these steps. 
+  - Reset the logger, at the beginning of each experiment, once all sites have been planted and all SMP are in the ground. 
 
 1. Clear debris from around weather station and sensors.
 2. Check sensors for position and cleanliness.
