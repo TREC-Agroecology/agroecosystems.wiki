@@ -1,4 +1,4 @@
-#### Soil Sampling 
+#### Soil Sampling Protocol 
 
 - Bulk Density
     - Samples taken once (01) per cropping cycle after mowing
@@ -21,6 +21,8 @@
     - Add dried gravel
     - Record water displacement
 
+- Soil Bulk Density Procedure: [Access Website](https://www.nrcs.usda.gov/Internet/FSE_DOCUMENTS/nrcs142p2_050957.pdf)
+
 - Organic matter content (SOM%)
    - Taken before planting, 2-3 weeks after plowing and disking.
    - Ensure ziplock bags are labeled accordingly.
@@ -29,6 +31,8 @@
    - Sieve samples at 2mm in the field, discard gravel.
    - Open bags, air dry soil for 2-4 weeks. 
 
+- Soil Organic Matter Procedure by Loss of Ignition (Z:\Groups\Agronomy\CropDiversity\AgroecosystemsExperiment\SOP-SoilAnalysis)
+
 ### LOI Ashing Method for SOM
 1. Weigh 0.2-0.5 soil or tissue into a 50-ml beaker. Record the weight of the beaker and total weight of the beaker and soil. 
 2. Place the beaker into a muffle furnace and make a map for the sample order because the written number on the glass beaker will be erased by the heat. 
@@ -36,7 +40,7 @@ Turn on MF. Set temperature at 250 C and maintain at this temperature for 30 min
   - Turn off MF and let the samples cool off in the MF until they are safe to remove (24 hours). Weight the samples **immediately** after they are removed from the MF to avoid moisture build up inside. 
 3. Record the total weight of the beaker and ash for Loss On Ignition (LOI) calculations.
 
-### Operating Muffle Furnace
+### Operating Muffle Furnace (TREC only)
 - First set muffle temperature 250 C, 30-minute steps:
 1.  Press scroll until "SP1"
 2. Press up or down until 250 C.
