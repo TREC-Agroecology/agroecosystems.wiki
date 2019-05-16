@@ -43,3 +43,6 @@
       - Wind / Wind direction
       - Rain
 
+#### Drone Photos (ECHO only)
+- When able after 4 weeks, potentially twice
+
