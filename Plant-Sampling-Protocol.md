@@ -1,4 +1,4 @@
-#### Plant sampling
+### Plant sampling
 
 - Emergence
   - record at 50% (anecdotal) per species per subplot rather than entire plot
@@ -19,7 +19,7 @@
   - count number of plant for each species in the 1 m quadrants.
   - use click counter (best) or by hand
 
-### Biomass harvest and plant count
+### Biomass Harvest and Plant Count
 <ol><li>Label twenty four (24) brown paper sample bags accordingly, per plot. Ninety six (96) total for TREC.</li>
       - eighteen (18) bags for cover crop biomass
       - six (06) bags for weed biomass
