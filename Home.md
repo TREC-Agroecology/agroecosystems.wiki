@@ -12,4 +12,4 @@ This is the organizing location for the agroecosystems experiment. Browse the pa
 
 
 ### Parallel Agroecosystems Trial
-- ECHO Global Farm [Access Website](https://www.echonet.org/)
+- [ECHO Global Farm](https://www.echonet.org/)
