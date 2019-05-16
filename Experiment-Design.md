@@ -43,9 +43,3 @@
       - Wind / Wind direction
       - Rain
 
-#### Cover Crop
-
-- Cover crops
-  - sorghum-sudangrass [90 Day 'Sweet N Sterile'] (_Sorghum bicolor x S. bicolor var. sudanese_)
-  - sunn-hemp (_crotalaria juncea_)
-  - velvet bean (_Mucuna deeringiana_)
