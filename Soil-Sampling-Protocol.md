@@ -1,6 +1,4 @@
-#### Soil Sampling Protocol 
-
-- Bulk Density
+#### Bulk Density
     - Samples taken once (01) per cropping cycle after mowing
     - Set up the sampling area, marked out for each sub-plot.
     - Steel ring  2-3"x2-3" placed on soil 
@@ -23,7 +21,7 @@
 
 - Soil Bulk Density Procedure: [Access Website](https://www.nrcs.usda.gov/Internet/FSE_DOCUMENTS/nrcs142p2_050957.pdf)
 
-- Organic matter content (SOM%)
+### Organic matter content (SOM%)
    - Taken before planting, 2-3 weeks after plowing and disking.
    - Ensure ziplock bags are labeled accordingly.
    - Set up the sampling area, marked out for each sub-plot.
