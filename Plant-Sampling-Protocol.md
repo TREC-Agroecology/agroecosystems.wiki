@@ -23,9 +23,9 @@
 <ol><li>Label twenty four (24) brown paper sample bags accordingly, per plot. Ninety six (96) total for TREC.</li>
       - eighteen (18) bags for cover crop biomass
       - six (06) bags for weed biomass
-<li> Place 1-meter quadrat in a subplot (9 m2 unit)</li>
-<li> Pull out cover crops and weeds by hand</li>
-<li> Separate cover crops by species and weeds (not by species)</li>
+<li> Place three (03) 1-meter quadrats in a subplot (9 m2 unit)</li>
+<li> Pull out cover crops and weeds by hand of each quadrant</li>
+<li> Separate cover crops by species and weeds (weeds not by species)</li>
 <li> Count the number of cover crop plants only, for each species </li>
 <li> Separate roots from leaves+stems for each cover crop species</li>
 <li> Weight roots, leaves+stems for each species. Weigh weeds fresh biomass</li>
