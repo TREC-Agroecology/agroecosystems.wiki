@@ -16,7 +16,7 @@
 
 - Stand count
   - Taken at the time of harvest
-  - count number of plant for each species in the 1 m quadrants.
+  - count number of plants for each species in the three (03) 1 m quadrants.
   - use click counter (best) or by hand
 
 ### Biomass Harvest and Plant Count
