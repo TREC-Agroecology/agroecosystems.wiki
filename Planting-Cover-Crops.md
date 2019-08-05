@@ -15,7 +15,7 @@
    - SS (30 lbs/ac) = 33.67 Kg/ha = 3.37 g/m2 = 30.30 g for 9m2
    - VB (50 lbs/ac) = 56.12 Kg/ha = 5.61 g/m2 = 50.51 g for 9m2 (50 seeds)
 
-- Number of envelopes for each cover crop treatment:
+- Number of envelopes for each cover crop treatment: (for both TREC & ECHO)
    - 36 envelops of 30.30 g for SH
    - 36 envelops of 30.30 g for SS
    - 36 envelops of 50 seeds for VB
@@ -25,5 +25,5 @@
 
 - First season sown late April/early May
 - Second season sown early-mid November
-- between plantings keep mowed (biweekly at ECHO)
+- between plantings keep mowed (biweekly at ECHO only)
 
