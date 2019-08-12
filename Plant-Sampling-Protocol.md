@@ -20,7 +20,7 @@
   - use click counter (best) or by hand
 
 ### Biomass Harvest and Plant Count
-<ol><li>Label nine (09) brown paper sample bags accordingly, per plot. Seventy two (36) total for TREC.</li>
+<ol><li>Label twenty four (24) brown paper sample bags accordingly, per plot. Ninty six (96) total for TREC.</li>
 <li> Place three (03) 1-meter quadrats in a subplot (9 m2 unit)</li>
 <li> Pull out cover crops and weeds by hand of each quadrant</li>
 <li> Separate cover crops by species and weeds (weeds not by species)</li>
