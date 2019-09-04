@@ -54,3 +54,14 @@ Turn on MF. Set temperature at 250 C and maintain at this temperature for 30 min
 10. Press up or down until "RUN"
 11. Press "PAGE" for actual temperature
 - Second set MF temperature to 550 C, 4 hours, repeat steps 1-11. 
+
+### Determination of Soil pH
+
+- Soil samples are placed in labeled brown paper bags and air-dried at 20° to 40°C for 48 hours.
+- Samples are crushed with a pestle and mortar and passed through a 10-mesh (2-mm opening) stain-less steel sieve.
+- The pH meter was calibrated using a two-point calibration of fresh buffer solutions of pH 4 and 7.
+- Scoop 10 cm3 (~10 g) of soil from the prepared sample into a 50-ml beaker.
+- With an automatic pipetting machine add 10 ml of distilled water for a 1:1 (vol/vol) ratio.
+- Thoroughly mix the solution for (+/-)30 minutes by shaking the sealed container or with a glass/plastic rod or mechanical stirrer and allow it to sit for a minimum of 10 minutes and a maximum of 2 hours.
+- Immerse the electrode in the beaker of soil water suspension, pH value is determined from an automatic display of the pH meter.
+- pH meter used: Oakton pH6+
