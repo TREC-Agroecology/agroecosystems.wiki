@@ -30,6 +30,6 @@
 <li> Take samples of 200 to 600 g (or 300 g per row) of root and leave+stem biomass for each cover crop species until a total of three (03) samples per species plant part is obtained per two rows (combine rows 1 &2, 3&4, 5&6 as needed)</li>
 <li> Place cover crop and weed biomass samples into brown paper bags, keeping stem+leaves seperate from roots.</li>
 <li> Spread remaining biomass evenly over sampled area</li>
-<li> Repeat steps 1-11 for each row, for a total of twentyfour (24) biomass samples for the enite plot</li>
+<li> Repeat steps 1-11 for each row, for a total of eighteen (18) biomass samples for the enite plot</li>
 <li> Use hedge trimmer to cut and the remaining biomass in the plot</li>
 <li> Dry down biomass measurements for 48 hours at 60C and weigh dry biomass after</li></ol>
