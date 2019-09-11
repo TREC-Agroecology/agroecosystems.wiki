@@ -32,4 +32,5 @@
 <li> Spread remaining biomass evenly over sampled area</li>
 <li> Repeat steps 1-11 for each row, for a total of eighteen (18) biomass samples for the enite plot</li>
 <li> Use hedge trimmer to cut and the remaining biomass in the plot</li>
+<li> Ensure all Mucuna pruriens is terminated, pull out remaing plants by the roots and lay biomass down in same unit</li>
 <li> Dry down biomass measurements for 48 hours at 60C and weigh dry biomass after</li></ol>
