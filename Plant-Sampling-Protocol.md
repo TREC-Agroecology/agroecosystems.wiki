@@ -7,7 +7,7 @@
 - Chlorophyll
    - use SPAD meter, 03 random samples taken on most basal fully grown leaf of separate individuals (small canopy, tall canopy, and average canopy) for each species per subplot.
    - record average of 03 measurements
-   - biweekly, starting at week 4 (weeks 4, 6, and 8)
+   - biweekly, starting at week 4 after planting [WAP] (weeks 4, 6, and 8)
 
 - Height of population
   - small canopy, tall canopy, and average canopy for each species per subplot unit
