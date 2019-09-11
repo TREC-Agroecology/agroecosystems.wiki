@@ -11,7 +11,7 @@
 
 - Height of population
   - small canopy, tall canopy, and average canopy for each species per subplot unit
-  - biweekly, starting at week 4 (weeks 4, 6, and 8)
+  - biweekly, starting at week 4 after planting [WAP] (weeks 4, 6, and 8)
   - use meter stick, from ground level
 
 - Stand count
