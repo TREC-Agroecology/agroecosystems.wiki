@@ -1,7 +1,7 @@
 - UF Soil and Plant Nutrient Analysis, Analytical Research Laboratory (ARL) [Access Website](http://arl.ifas.ufl.edu/ARL%20Analysis.asp)
 
 #### Bulk Density
-   - Samples taken once (01) per cropping cycle after mowing
+   - Samples are taken once (01) per cropping cycle after disking.
    - Set up the sampling area, marked out for each sub-plot.
    - Steel ring  2-3"x2-3" placed on soil 
    - Wood board placed on top of ring
