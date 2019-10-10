@@ -57,7 +57,7 @@ Turn on MF. Set temperature at 250 C and maintain at this temperature for thirty
 
 ### Determination of Soil pH
 
-- For each site, one (01) composite sample of 30-60g is obtained per two (02) rows (combine rows 1 &2, 3&4, 5&6). 
+- For each site, one (01) composite sample of ~60g is obtained per one (01) row. For a total of six (06) samples per site. 
 - Soil samples are placed in labeled brown paper bags and air-dried at 20° to 40°C for 48 hours.
 - Samples are crushed with a pestle and mortar and passed through a #10-mesh (2-mm opening) stain-less steel sieve.
 - The pH meter is calibrated using a two-point calibration of fresh buffer solutions of pH 4 and 7.
