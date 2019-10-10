@@ -12,7 +12,7 @@
    - Samples weighed and recorded without lid, canister teared 
    - Samples placed in drying oven for 48-96hrs. at 105 C. 
    - Samples weighed and recorded without lid after drying, canister teared  
-   - All samples sieved at 2 mm
+   - All samples sieved at 2-mm
    - Small aggregates and gravels ground with pestle and mortar 
    - Samples sieved again
    - Separate soil from gravel, weigh and record each 
@@ -27,8 +27,8 @@
    - Taken before planting, 2-3 weeks after plowing and disking.
    - Ensure ziplock bags are labeled accordingly.
    - Set up the sampling area, marked out for each sub-plot.
-   - Take composite samples, randomly sampled 03 hand-trowels (depth of 10 cm) full of soil per subplot.
-   - Sieve samples at 2mm in the field, discard gravel.
+   - Take composite samples, randomly sampled three (03) hand-trowels (depth of 10 cm) full of soil per subplot.
+   - Sieve samples at 2-mm in the field, discard gravel.
    - Open bags, air dry soil for 2-4 weeks. 
 
 - Soil Organic Matter Procedure by Loss of Ignition (Z:\Groups\Agronomy\CropDiversity\AgroecosystemsExperiment\SOP-SoilAnalysis)
@@ -36,12 +36,12 @@
 ### LOI Ashing Method for SOM
 1. Weigh 0.2-0.5 soil or tissue into a 50-ml beaker. Record the weight of the beaker and total weight of the beaker and soil. 
 2. Place the beaker into a muffle furnace and make a map for the sample order because the written number on the glass beaker will be erased by the heat. 
-Turn on MF. Set temperature at 250 C and maintain at this temperature for 30 mins.  Increase temperature to 400 C and maintain for 04 hours. 
-  - Turn off MF and let the samples cool off in the MF until they are safe to remove (24 hours). Weight the samples **immediately** after they are removed from the MF to avoid moisture build up inside. 
+Turn on MF. Set temperature at 250 C and maintain at this temperature for thirty (30) mins.  Increase temperature to 400 C and maintain for four (04) hours. 
+  - Turn off MF and let the samples cool off in the MF until they are safe to remove about twenty-four (24) hours. Weight the samples **immediately** after they are removed from the MF to avoid moisture build-up inside. 
 3. Record the total weight of the beaker and ash for Loss On Ignition (LOI) calculations.
 
 ### Operating Muffle Furnace (TREC only)
-- First set muffle temperature 250 C, 30-minute steps:
+- First set muffle temperature to 250 C for thirty (30) minutes, steps:
 1.  Press scroll until "SP1"
 2. Press up or down until 250 C.
 3. Press scroll until "SP.RAT"
@@ -53,15 +53,16 @@ Turn on MF. Set temperature at 250 C and maintain at this temperature for 30 min
 9. Press scroll until "T.STAT" 
 10. Press up or down until "RUN"
 11. Press "PAGE" for actual temperature
-- Second set MF temperature to 550 C, 4 hours, repeat steps 1-11. 
+- Second set MF temperature to 550 C, for four (04) hours, and repeat steps 1-11. 
 
 ### Determination of Soil pH
 
+- For each site, one (01) composite sample of 30-60g is obtained per two (02) rows (combine rows 1 &2, 3&4, 5&6). 
 - Soil samples are placed in labeled brown paper bags and air-dried at 20° to 40°C for 48 hours.
-- Samples are crushed with a pestle and mortar and passed through a 10-mesh (2-mm opening) stain-less steel sieve.
-- The pH meter was calibrated using a two-point calibration of fresh buffer solutions of pH 4 and 7.
+- Samples are crushed with a pestle and mortar and passed through a #10-mesh (2-mm opening) stain-less steel sieve.
+- The pH meter is calibrated using a two-point calibration of fresh buffer solutions of pH 4 and 7.
 - Scoop 10 cm3 (~10 g) of soil from the prepared sample into a 50-ml beaker.
-- With an automatic pipetting machine add 10 ml of distilled water for a 1:1 (vol/vol) ratio.
-- Thoroughly mix the solution for (+/-)30 minutes by shaking the sealed container or with a glass/plastic rod or mechanical stirrer and allow it to sit for a minimum of 10 minutes and a maximum of 2 hours.
+- With an automatic pipetting machine, if available, add 10 ml of distilled water for a 1:1 (vol/vol) ratio.
+- Thoroughly mix the solution for (+/-)thirty (30) minutes by shaking the sealed container or with a glass/plastic rod or mechanical stirrer, and allow it to sit for a minimum of ten (10) minutes and a maximum of two (02) hours.
 - Immerse the electrode in the beaker of soil water suspension, pH value is determined from an automatic display of the pH meter.
 - pH meter used: Oakton pH6+
