@@ -17,7 +17,7 @@
    - Samples sieved again
    - Separate soil from gravel, weigh and record each 
    - Discard soil, keep gravel 
-    - Measure 200ml of DI water
+    - Measure 200ml of deionized (DI) water
     - Add dried gravel
     - Record water displacement
 
@@ -62,7 +62,7 @@ Turn on MF. Set temperature at 250 C and maintain at this temperature for thirty
 - Samples are crushed with a pestle and mortar and passed through a #10-mesh (2-mm opening) stain-less steel sieve.
 - The pH meter is calibrated using a two-point calibration of fresh buffer solutions of pH 4 and 7.
 - Scoop 10 cm3 (~10 g) of soil from the prepared sample into a 50-ml beaker.
-- With an automatic pipetting machine, if available, add 10 ml of distilled water for a 1:1 (vol/vol) ratio.
+- With an automatic pipetting machine, if available, add 10 ml of deionized (DI) water for a 1:1 (vol/vol) ratio.
 - Thoroughly mix the solution for (+/-)thirty (30) minutes by shaking the sealed container or with a glass/plastic rod or mechanical stirrer, and allow it to sit for a minimum of ten (10) minutes and a maximum of two (02) hours.
 - Immerse the electrode in the beaker of soil water suspension, pH value is determined from an automatic display of the pH meter.
 - pH meter used: Oakton pH6+
