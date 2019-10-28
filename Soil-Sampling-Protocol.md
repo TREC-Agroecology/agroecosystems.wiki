@@ -6,9 +6,9 @@
    - Steel ring  2-3"x2-3" placed on soil 
    - Wood board placed on top of ring
    - Rubber hammer used to tap ring flush into ground
-   - cover ring with a cap (to prevent soil from accidentally getting in) 
-   - use hand trowel used to get under steel ring and remove sample 
-   - place soil sample into metal 236.6ml (8oz) canister. 
+   - Cover ring with a cap (to prevent soil from accidentally getting in) 
+   - Use a hand trowel to get under steel ring and remove sample 
+   - Place soil sample into metal 236.6ml (8oz) canister. 
    - Samples weighed and recorded without lid, canister teared 
    - Samples placed in drying oven for 48-96hrs. at 105 C. 
    - Samples weighed and recorded without lid after drying, canister teared  
@@ -17,14 +17,14 @@
    - Samples sieved again
    - Separate soil from gravel, weigh and record each 
    - Discard soil, keep gravel 
-    - Measure 200ml of deionized (DI) water
-    - Add dried gravel
-    - Record water displacement
+      * - In a 500 ml beaker, measure 200 ml of deionized (DI) water
+      * - Add dried gravel
+      * - Record water displacement
 
 - Soil Bulk Density Procedure: [Access Website](https://www.nrcs.usda.gov/Internet/FSE_DOCUMENTS/nrcs142p2_050957.pdf)
 
 ### Organic matter content (SOM%)
-   - Taken before planting, 2-3 weeks after plowing and disking.
+   - Taken before planting, 1-2 weeks after plowing and disking.
    - Ensure ziplock bags are labeled accordingly.
    - Set up the sampling area, marked out for each sub-plot.
    - Take composite samples, randomly sampled three (03) hand-trowels (depth of 10 cm) full of soil per subplot.
