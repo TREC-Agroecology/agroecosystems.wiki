@@ -1,7 +1,7 @@
 - UF Soil and Plant Nutrient Analysis, Analytical Research Laboratory (ARL) [Access Website](http://arl.ifas.ufl.edu/ARL%20Analysis.asp)
 
 #### Bulk Density
-   - Samples are taken once (01) per cropping cycle after disking.
+   - Samples are taken once (01) per cropping cycle, 1-2 weeks after disking.
    - Set up the sampling area, marked out for each sub-plot.
    - Steel ring  2-3"x2-3" placed on soil 
    - Wood board placed on top of ring
@@ -24,7 +24,7 @@
 - Soil Bulk Density Procedure: [Access Website](https://www.nrcs.usda.gov/Internet/FSE_DOCUMENTS/nrcs142p2_050957.pdf)
 
 ### Organic matter content (SOM%)
-   - Taken before planting, 1-2 weeks after plowing and disking.
+   - Samples are taken once (01) per cropping cycle, 1-2 weeks after disking.
    - Ensure ziplock bags are labeled accordingly.
    - Set up the sampling area, marked out for each sub-plot.
    - Take composite samples, randomly sampled three (03) hand-trowels (depth of 10 cm) full of soil per subplot.
@@ -57,7 +57,8 @@ Turn on MF. Set temperature at 250 C and maintain at this temperature for thirty
 
 ### Determination of Soil pH
 
--	For each site, one (01) sample of ~40g is obtained per subunit, for a total of thirty-six (36) samples.
+-	Samples are taken once (01) per cropping cycle, 1-2 weeks after disking.
+-       For each site, one (01) sample of ~40g is obtained per subunit, for a total of thirty-six (36) samples.
 -	Soil samples are placed in labeled brown paper bags and air-dried at 20° to 40°C for 48 hours.
 -	Samples are crushed with a pestle and mortar (as needed) and passed through a #10-mesh (2-mm opening) stain-less steel sieve.
 -	The pH meter is calibrated using a three-point calibration of fresh buffer solutions of pH 4, 7, and 10.
