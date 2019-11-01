@@ -29,7 +29,7 @@
    - Set up the sampling area, marked out for each sub-plot.
    - Take composite samples, randomly sampled three (03) hand-trowels (depth of 10 cm) full of soil per subplot.
    - Sieve samples at 2-mm in the field, discard gravel.
-   - Open bags, air dry soil for 2-4 weeks. 
+   - Open bags, air dry soil for 1-4 weeks (dependant on moisture content). 
 
 - Soil Organic Matter Procedure by Loss of Ignition (Z:\Groups\Agronomy\CropDiversity\AgroecosystemsExperiment\SOP-SoilAnalysis)
 
