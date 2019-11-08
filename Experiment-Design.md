@@ -12,6 +12,7 @@
 - Plot size = 20m20m = 65.6ft 65.6ft
 - Subplot size = 3m3m = 9.8ft9.8ft
 - Space between subplots = 0.43 m = 1.4 ft between subplots
+- Space between rows = 9" spacing in an E-W direction for 14 rows per unit 
 
 - Put a flag at the following measurements:
    - 3 m = 9.8 ft
