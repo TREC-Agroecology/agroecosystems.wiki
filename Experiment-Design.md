@@ -13,6 +13,7 @@
 - Subplot size = 3m3m = 9.8ft9.8ft
 - Space between subplots = 0.43 m = 1.4 ft between subplots
 - Space between rows = 9" spacing in an E-W direction for 14 rows per unit 
+- Space of row buffers = 1.4' 
 
 - Put a flag at the following measurements:
    - 3 m = 9.8 ft
