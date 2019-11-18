@@ -58,7 +58,8 @@ Turn on MF. Set temperature at 250 C and maintain at this temperature for thirty
 ### Determination of Soil pH
 
 -	Samples are taken once (01) per cropping cycle, 1-2 weeks after disking.
--       For each site, one (01) sample of ~40g is obtained per subunit, for a total of thirty-six (36) samples.
+-       For each site, one (01) sample of ~40g is obtained per subunit, 
+for a total of thirty-six (36) samples.
 -	Soil samples are placed in labeled brown paper bags and air-dried at 20° to 40°C for 48 hours.
 -	Samples are crushed with a pestle and mortar (as needed) and passed through a #10-mesh (2-mm opening) stain-less steel sieve.
 -	The pH meter is calibrated using a three-point calibration of fresh buffer solutions of pH 4, 7, and 10.
