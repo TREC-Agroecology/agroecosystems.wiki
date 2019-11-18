@@ -57,17 +57,17 @@ Turn on MF. Set temperature at 250 C and maintain at this temperature for thirty
 
 ### Determination of Soil pH
 
--	Samples are taken once (01) per cropping cycle, 1-2 weeks after disking.
--      For each site, one (01) sample of ~40g is obtained per subunit, for a total of thirty-six (36) samples.
--	Soil samples are placed in labeled brown paper bags and air-dried at 20° to 40°C for 48 hours.
--	Samples are crushed with a pestle and mortar (as needed) and passed through a #10-mesh (2-mm opening) stain-less steel sieve.
--	The pH meter is calibrated using a three-point calibration of fresh buffer solutions of pH 4, 7, and 10.
--	The pH of the deionized (DI) water is taken before starting (~pH 7). 
--	If in lab DI water in unreliable, obtain from store-bought gallon jugs. 
--	Scoop 40 cm3 (~40 g) of soil from the prepared sample into a 150-ml beaker.
--	With an automatic pipetting machine, if available, add 40 ml of DI water for a 1:1 (vol/vol) ratio.
--	Thoroughly mix the solution for (+/-) ten (10) minutes by shaking the sealed container or with a glass/plastic rod or mechanical stirrer and allow it to sit for a minimum of ten (10) minutes and a maximum of two (02) hours.
--	Filtration through Whatman filters is optional and will not affect readings. 
--	Immerse the electrode in the beaker of soil water suspension, pH value is determined from an automatic display of the pH meter.
--	pH meter used: Oakton pH6+
+- Samples are taken once (01) per cropping cycle, 1-2 weeks after disking.
+- For each site, one (01) sample of ~40g is obtained per subunit, for a total of thirty-six (36) samples.
+- Soil samples are placed in labeled brown paper bags and air-dried at 20° to 40°C for 48 hours.
+- Samples are crushed with a pestle and mortar (as needed) and passed through a #10-mesh (2-mm opening) stain-less steel sieve.
+- The pH meter is calibrated using a three-point calibration of fresh buffer solutions of pH 4, 7, and 10.
+- The pH of the deionized (DI) water is taken before starting (~pH 7). 
+- If in lab DI water in unreliable, obtain from store-bought gallon jugs. 
+- Scoop 40 cm3 (~40 g) of soil from the prepared sample into a 150-ml beaker.
+- With an automatic pipetting machine, if available, add 40 ml of DI water for a 1:1 (vol/vol) ratio.
+- Thoroughly mix the solution for (+/-) ten (10) minutes by shaking the sealed container or with a glass/plastic rod or mechanical stirrer and allow it to sit for a minimum of ten (10) minutes and a maximum of two (02) hours.
+- Filtration through Whatman filters is optional and will not affect readings. 
+- Immerse the electrode in the beaker of soil water suspension, pH value is determined from an automatic display of the pH meter.
+- pH meter used: Oakton pH6+
 
