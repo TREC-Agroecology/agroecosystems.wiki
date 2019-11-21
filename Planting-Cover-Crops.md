@@ -25,5 +25,22 @@
 
 - First season sown late April/early May
 - Second season sown early-mid November
+- Third season sown early May
+- Fourth season sown early November
 - between plantings keep mowed (biweekly at ECHO only)
+
+#### Irrigation 
+- First 3 weeks, every 2-3 days for 2-4 hours dependant on rainfall. 
+- Summer
+    - 14 May 2019, 4 hours
+    - 16 May 2019, 2.5 hours
+    - 18 May 2019, 2.5 hours	    
+    - 20 May 2019, 2.5 hours
+    - 22 May 2019, 2.5 hours
+    - 24 May 2019, 2.5 hours
+    - 27 May 2019, 2.5 hours
+    - 29 May 2019, 2.5 hours
+    - 31 May 2019, 2.5 hours
+
+- Winter
 
