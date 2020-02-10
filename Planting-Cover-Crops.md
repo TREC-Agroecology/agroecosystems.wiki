@@ -15,7 +15,7 @@
    - SS (30 lbs/ac) = 33.67 Kg/ha = 3.37 g/m2 = 30.30 g for 9m2
    - VB (50 lbs/ac) = 56.12 Kg/ha = 5.61 g/m2 = 50.51 g for 9m2 (50 seeds)
 
-- Number of envelopes for each cover crop treatment: (for both TREC & ECHO)
+- Number of envelopes for each cover crop treatment: (24 TREC & 12 ECHO)
    - 36 envelops of 30.30 g for SH
    - 36 envelops of 30.30 g for SS
    - 36 envelops of 50 seeds for VB
