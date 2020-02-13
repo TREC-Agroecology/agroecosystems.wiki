@@ -4,10 +4,10 @@
 
 - NEON Plant Sampling
    - 20 x 20 m block immediately N and S of the cover crop trial
-   - 01 time per year, goal for completion in dry season
+   - 01 time per year, a goal for completion in the dry season
    - point 31 is southwest corner
 
-#### Plot and subplot dimensions
+#### Coover crop plot and subplot dimensions
 
 - Plot size = 20m20m = 65.6ft 65.6ft
 - Subplot size = 3m3m = 9.8ft9.8ft
