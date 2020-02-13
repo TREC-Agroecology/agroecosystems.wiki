@@ -7,7 +7,7 @@
    - 01 time per year, a goal for completion in the dry season
    - point 31 is southwest corner
 
-#### Coover crop plot and subplot dimensions
+#### Cover crop plot and subplot dimensions
 
 - Plot size = 20m20m = 65.6ft 65.6ft
 - Subplot size = 3m3m = 9.8ft9.8ft
