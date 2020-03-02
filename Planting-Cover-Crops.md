@@ -31,7 +31,7 @@
 
 #### Irrigation 
 - First 3 weeks, every 2-3 days for 2-4 hours dependant on rainfall. 
-- Summer
+- `Summer`
     - 14 May 2019, 4 hours
     - 16 May 2019, 2.5 hours
     - 18 May 2019, 2.5 hours	    
@@ -42,19 +42,19 @@
     - 29 May 2019, 2.5 hours
     - 31 May 2019, 2.5 hours
 
-- Winter
-   - 11/7/2019	Block 1 and 4	4
-   - 11/8/2019	Block 14 and 15	4
-   - 11/9/2019	Block 1 and 4	    2.5
-   - 11/10/2019	Block 14 and 15	2.5
-   - 11/11/2019	Block 1 and 4	2.5
-   - 11/12/2019	Block 14 and 15	2.5
-   - 11/13/2019		rain 
-   - 11/14/2019		rain 
-   - 11/15/2019		rain 
-   - 11/18/2019	Blocks 1, 4, 14, and 15	2.5
-   - 11/20/2019	Blocks 1 ,4, 14, and 15 	2.5
-   - 11/22/2019	Blocks 1, 4, 14, and 15	2.5
+- `Winter`
+   - 7 Nov 2019, 4 hours
+   - 8 Nov 2019, 4 hours
+   - 9 Nov 2019, 2.5 hours
+   - 10 Nov 2019, 2.5 hours
+   - 11 Nov 2019, 2.5 hours
+   - 12 Nov 2019, 2.5 hours
+   - 13 Nov 2019, rain 
+   - 14 Nov 2019, rain 
+   - 15 Nov 2019, rain 
+   - 18 Nov 2019, 2.5 hours
+   - 20 Nov 2019, 2.5 hours
+   - 22 Nov 2019, 2.5 hours
 
 
 
