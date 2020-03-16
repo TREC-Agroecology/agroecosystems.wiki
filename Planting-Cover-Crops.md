@@ -9,6 +9,7 @@
 
 - Even-spacing (1/2" depth with 9" spacing in an E-W direction for 14 rows per unit)
 - Approximate rate: 30 lbs / ac sorghum and sunn-hemp, 50 lbs / ac velvet bean
+- Between plantings keep mowed (biweekly at ECHO only)
 
 - Seeding rates for the cover crops
    - SH (30 lbs/ac) = 33.67 Kg/ha = 3.37 g/m2 = 30.30 g for 9m2
@@ -27,7 +28,7 @@
 - Second season sown early-mid November
 - Third season sown early May
 - Fourth season sown early November
-- between plantings keep mowed (biweekly at ECHO only)
+
 
 #### Irrigation 
 - First 3 weeks, every 2-3 days for 2-4 hours dependant on rainfall. 
