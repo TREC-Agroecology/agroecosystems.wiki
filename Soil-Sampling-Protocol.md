@@ -69,5 +69,6 @@ Turn on MF. Set temperature at 250 C and maintain at this temperature for thirty
 - Thoroughly mix the solution for (+/-) ten (10) minutes by shaking the sealed container or with a glass/metal/plastic rod or mechanical stirrer and allow it to sit for a minimum of ten (10) minutes and a maximum of two (02) hours.
 - Filtration through Whatman filters is optional and will not affect readings. 
 - Immerse the electrode in the beaker of soil water suspension, pH value is determined from an automatic display of the pH meter.
+- Take multiple readings (~2-3) for averaging. 
 - pH meter used: Oakton pH6+
 
