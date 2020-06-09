@@ -66,7 +66,7 @@ Turn on MF. Set temperature at 250 C and maintain at this temperature for thirty
 - If in lab DI water in unreliable, obtain from store-bought gallon jugs. 
 - Scoop 40 cm3 (~40 g) of soil from the prepared sample into a 150-ml beaker.
 - With an automatic pipetting machine, if available, add 40 ml of DI water for a 1:1 (vol/vol) ratio.
-- Thoroughly mix the solution for (+/-) ten (10) minutes by shaking the sealed container or with a glass/plastic rod or mechanical stirrer and allow it to sit for a minimum of ten (10) minutes and a maximum of two (02) hours.
+- Thoroughly mix the solution for (+/-) ten (10) minutes by shaking the sealed container or with a glass/metal/plastic rod or mechanical stirrer and allow it to sit for a minimum of ten (10) minutes and a maximum of two (02) hours.
 - Filtration through Whatman filters is optional and will not affect readings. 
 - Immerse the electrode in the beaker of soil water suspension, pH value is determined from an automatic display of the pH meter.
 - pH meter used: Oakton pH6+
