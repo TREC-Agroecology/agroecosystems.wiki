@@ -62,6 +62,7 @@ Turn on MF. Set temperature at 250 C and maintain at this temperature for thirty
 - Soil samples are placed in labeled brown paper bags and air-dried at 20° to 40°C for 48 hours.
 - Samples are crushed with a pestle and mortar (as needed) and passed through a #10-mesh (2-mm opening) stain-less steel sieve.
 - The pH meter is calibrated using a three-point calibration of fresh buffer solutions of pH 4, 7, and 10.
+- Replace the electrode storage solution periodically (3 mol KCL).
 - The pH of the deionized (DI) water is taken before starting (~pH 7). 
 - If in lab DI water in unreliable, obtain from store-bought gallon jugs. 
 - Scoop 40 cm3 (~40 g) of soil from the prepared sample into a 150-ml beaker.
