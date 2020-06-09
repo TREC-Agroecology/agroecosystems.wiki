@@ -42,6 +42,7 @@ Turn on MF. Set temperature at 250 C and maintain at this temperature for thirty
 
 ### Operating Muffle Furnace (TREC only).
 - First set muffle temperature to 250 C for thirty (30) minutes, steps:
+- At any point, press page to return to the main menu. 
 1. Press scroll until "SP1".
 2. Press up or down until 250 C.
 3. Press scroll until "SP.RAT".
@@ -52,7 +53,7 @@ Turn on MF. Set temperature at 250 C and maintain at this temperature for thirty
 8. Press page for actual current furnace temperature.
 9. Press scroll until "T.STAT". 
 10. Press up or down until "RUN".
-11. Press page for actual temperature.
+11. Press page for actual temperature, and to check if the cycle is running.
 - Second set MF temperature to 550 C, for four (04) hours, and repeat steps 1-11. 
 
 ### Determination of Soil pH
