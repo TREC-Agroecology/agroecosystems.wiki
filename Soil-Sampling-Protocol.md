@@ -40,7 +40,8 @@ Turn on MF. Set temperature at 250 C and maintain at this temperature for thirty
   - Turn off MF and let the samples cool off in the MF until they are safe to remove about twenty-four (24) hours. Weight the samples **immediately** after they are removed from the MF to avoid moisture build-up inside. 
 3. Record the total weight of the beaker and ash for Loss On Ignition (LOI) calculations.
 
-### Operating Muffle Furnace (TREC only).
+### Operating Muffle Furnace
+
 - First set muffle temperature to 250 C for thirty (30) minutes, steps:
 - At any point, press page to return to the main menu. 
 1. Press scroll until "SP1".
@@ -49,12 +50,13 @@ Turn on MF. Set temperature at 250 C and maintain at this temperature for thirty
 4. Press up or down until "OFF" (No Ramp).
 5. Press scroll until "TM.CFG".
 6. Press up or down until "DWELL".
-7. Press scroll until DWELL time shows. Press up or down until 30 minutes. (4 hours).
-8. Press page for actual current furnace temperature.
-9. Press scroll until "T.STAT". 
-10. Press up or down until "RUN".
-11. Press page for actual temperature, and to check if the cycle is running.
-- Second set MF temperature to 550 C, for four (04) hours, and repeat steps 1-11. 
+7. Press scroll until DWELL with time shows. 
+8. Press up or down until 30 minutes. (4 hours).
+9. Press page for actual current furnace temperature.
+10. Press scroll until "T.STAT". 
+11. Press up or down until "RUN".
+12. Press page for actual temperature, and to check if the cycle is running.
+- Second set MF temperature to 550 C, for four (04) hours, and repeat steps 1-12. 
 
 ### Determination of Soil pH
 
