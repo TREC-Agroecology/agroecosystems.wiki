@@ -19,15 +19,15 @@
 • Each litterbag (0.02 m2) will have 25g of fresh-cut aboveground biomass, which will be 20 bags per ratio.
 
 
-100SH/0SS (25g of sunn hemp)
+              100SH/0SS (25g of sunn hemp)
 
-75SH/25SS (18.7g of sunn hemp and 6.3g of sorghum)
+              75SH/25SS (18.7g of sunn hemp and 6.3g of sorghum)
 
-50SH/50SS (12.5g of sunn hemp and 12.5g of sorghum)
+              50SH/50SS (12.5g of sunn hemp and 12.5g of sorghum)
 
-25SH/75SS (18.7g of sorghum and 6.3g of sunn hemp)
+              25SH/75SS (18.7g of sorghum and 6.3g of sunn hemp)
 
-0SH/100SS (25g of sorghum)
+              0SH/100SS (25g of sorghum)
 
 
 • Heat-seal the bags and then place them randomly back in the field from where the cover crop biomass was harvested.
