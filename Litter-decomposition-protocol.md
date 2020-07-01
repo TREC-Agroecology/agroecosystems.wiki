@@ -1,4 +1,5 @@
 • Collect six (6) ~200g samples of fresh aboveground biomass (leaves and stems) for each cover crop species (sunn hemp and sorghum sudangrass), so twelve (12) samples totaling ~1200g. Place samples in labeled and dated brown paper bags for drying. 
+
 • Dry them down in a forced-air drier at 75 C (167 F) to a constant weight (no change for two (2) consecutive samples twenty-four (24) hours apart).
 
 • Four (4) 50g dried biomass samples per species, so eight (8) samples totaling ~400g, will be sent for analysis of N and C.
