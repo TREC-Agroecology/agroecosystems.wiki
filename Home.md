@@ -11,5 +11,6 @@ This is the organizing location for the agroecosystems experiment. Browse the pa
 - [Weather Station Data Collection](https://github.com/TREC-Agroecology/agroecosystems/wiki/Weather-Station-Data-Collection) : Setting up, Data collection
 
 
-### Parallel Agroecosystems Trial
+### Parallel Agroecosystems Trials
 - [ECHO Global Farm](https://www.echonet.org/)
+- [Litter Decomposition Protocol](https://github.com/TREC-Agroecology/agroecosystems/wiki/Litter-decomposition-protocol)
