@@ -9,7 +9,7 @@
 
 • Each of the five (5) treatment will have four (4) replicates and six (6) retrieval dates, which will give one hundred twenty (120) litterbags in total.
 
-• Each litterbag (0.02 m2) will have 25g of fresh-cut aboveground biomass, which will be twenty-four (24) bags per ratio.
+• Each litterbag (0.02 m2) will have 25g of fresh-cut aboveground biomass, which will be twenty-four (24) bags per ratio for a total of ~600g.
 
 - 100SH/0SS (25g of sunn hemp).
 - 75SH/25SS (18.7g of sunn hemp and 6.3g of sorghum).
@@ -17,7 +17,7 @@
 - 25SH/75SS (18.7g of sorghum and 6.3g of sunn hemp).
 - 0SH/100SS (25g of sorghum).
 
-• Heat-seal the bags and then place them randomly back in the field from where the cover crop biomass was harvested.
+• Heat-seal, at least in two (2) locations, the bags and then place them randomly back in the field from where the cover crop biomass was harvested.
 
 • Pin the bags to the soil surface with ground staples.
 
