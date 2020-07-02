@@ -2,7 +2,7 @@
 
 • Dry them down in a forced-air drier at 75 C (167 F) to a constant weight (no change for two (2) consecutive samples twenty-four (24) hours apart).
 
-• Four (4) 50g dried biomass samples per species, so eight (8) samples totaling ~400g, will be sent for analysis of N and C.
+• Four (4) 50g dried biomass samples per species, so eight (8) samples totaling ~400g, will be sent for analysis of nitrogen (N) and carbon (C).
 
 • Collect a random amount ~25g of fresh aboveground biomass (leaves and stems) for both species.
 
@@ -18,13 +18,15 @@
 - 25SH/75SS (18.7g of sorghum and 6.3g of sunn hemp).
 - 0SH/100SS (25g of sorghum).
 
-• Heat-seal, at least in two (2) locations, the bags and then place them randomly back in the field from where the cover crop biomass was harvested.
+• Heat-seal the bags in at least two or three (2-3) locations from the top, creating a space to anchor the pins into. 
 
-• Pin the bags to the soil surface with ground staples.
+• Place the bags in a random block design (RBD) back in the field from where the cover crop biomass was harvested.
+
+• Secure the bags to the soil surface with ground pins.
 
 • Flag the bags to make sure the position is clear.
 
-• Retrieve the litterbags at 4, 7, 14, 28, 42, and 56 days after placement from the soil surface.
+• Retrieve the litterbags at 4, 7, 14, 28, 42, and 56 days respectively, after placement on the soil surface.
 
 • Send samples after retrieval to Dr. Ruzi Moreno’s lab in North Florida Research and Education Center (NFREC), for analysis of N and C.
 
