@@ -74,5 +74,5 @@ Turn on MF. Set temperature at 250 C and maintain at this temperature for thirty
 - Filtration through Whatman filters is optional and will not affect readings. 
 - Immerse the electrode in the beaker of soil water suspension, pH value is determined from an automatic display of the pH meter.
 - Take multiple readings (~2-3) for averaging. 
-- pH meter used: Oakton pH6+
+- pH meter used: Oakton pH6+ [Detailed SOP](https://github.com/TREC-Agroecology/lab-wiki/wiki/Lab-Equipment-SOP)
 
