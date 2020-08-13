@@ -59,7 +59,7 @@ Turn on MF. Set temperature at 250 C and maintain at this temperature for thirty
 - Second set MF temperature to 550 C, for four (04) hours, and repeat steps 1-12. 
 
 ### Determination of Soil pH
-
+- pH meter used: Oakton pH6+ [Detailed SOP](https://github.com/TREC-Agroecology/lab-wiki/wiki/Lab-Equipment-SOP)
 - Samples are taken once (01) per cropping cycle, 1-2 weeks after disking.
 - For each site, one (01) sample of ~40g is obtained per subunit, for a total of thirty-six (36) samples.
 - Soil samples are placed in labeled brown paper bags and air-dried at 20° to 40°C for 48 hours.
@@ -74,5 +74,5 @@ Turn on MF. Set temperature at 250 C and maintain at this temperature for thirty
 - Filtration through Whatman filters is optional and will not affect readings. 
 - Immerse the electrode in the beaker of soil water suspension, pH value is determined from an automatic display of the pH meter.
 - Take multiple readings (~2-3) for averaging. 
-- pH meter used: Oakton pH6+ [Detailed SOP](https://github.com/TREC-Agroecology/lab-wiki/wiki/Lab-Equipment-SOP)
+
 
