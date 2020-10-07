@@ -22,10 +22,9 @@
       * - Record water displacement
 
 - Calculations:
-
-      * - Soil Water Content (g/g) = (weight of most soil - weight of dry soil)/weight of dry soil
-      * - Soil Bulk Density [SBD] (g/cm3) = oven-dry weight of soil/volume of soil
-      * - Soil porosity (%) = 1 - (SBD/2.65)
+       * - Soil Water Content (g/g) = (weight of most soil - weight of dry soil)/weight of dry soil
+       * - Soil Bulk Density [SBD] (g/cm3) = oven-dry weight of soil/volume of soil
+       * - Soil porosity (%) = 1 - (SBD/2.65)
 
 - Soil Bulk Density Procedure: [Access Website](https://www.nrcs.usda.gov/Internet/FSE_DOCUMENTS/nrcs142p2_050957.pdf)
 
