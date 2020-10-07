@@ -46,9 +46,9 @@ Turn on MF. Set temperature at 250 C and maintain at this temperature for thirty
 3. Record the total weight of the beaker and ash for Loss On Ignition (LOI) calculations.
 
 - Calculations:
-      * - LOI_1: =100-((Wt_Soil_g/AshWt_g)*100)
-      * - LOI_2: =((Wt_Soil_g-AshWt_g)/Wt_Soil_g)*100
-      * - AshWt_g:  =(Post-IgnitionWT_g - Wt_Beaker_g)
+   * - LOI_1: =100-((Wt_Soil_g/AshWt_g)*100)
+   * - LOI_2: =((Wt_Soil_g-AshWt_g)/Wt_Soil_g)*100 
+   * - AshWt_g:  =(Post-IgnitionWT_g - Wt_Beaker_g)
 
 ### Operating Muffle Furnace
 
