@@ -21,6 +21,11 @@
       * - Add dried gravel
       * - Record water displacement
 
+- Calculations:
+      * - Soil Water Content (g/g) = (weight of most soil - weight of dry soil)/weight of dry soil
+      * - Soil Bluk Density [SBD] (g/cm3) = oven-dry weight of soil/volume of soil
+      * - Soil porosity (%) = 1 - (SBD/2.65)
+
 - Soil Bulk Density Procedure: [Access Website](https://www.nrcs.usda.gov/Internet/FSE_DOCUMENTS/nrcs142p2_050957.pdf)
 
 ### Organic matter content (SOM%)
@@ -39,6 +44,11 @@
 Turn on MF. Set temperature at 250 C and maintain at this temperature for thirty (30) mins.  Increase temperature to 400 C and maintain for four (04) hours. 
   - Turn off MF and let the samples cool off in the MF until they are safe to remove about twenty-four (24) hours. Weight the samples **immediately** after they are removed from the MF to avoid moisture build-up inside. 
 3. Record the total weight of the beaker and ash for Loss On Ignition (LOI) calculations.
+
+- Calculations:
+      * - LOI_1: =100-((Wt_Soil_g/AshWt_g)*100)
+      * - LOI_2: =((Wt_Soil_g-AshWt_g)/Wt_Soil_g)*100
+      * - AshWt_g:  =(Post-IgnitionWT_g - Wt_Beaker_g)
 
 ### Operating Muffle Furnace
 
